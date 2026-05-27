@@ -1,0 +1,8 @@
+{
+  "name": "base-airdrop-checker",
+  "version": "1.0.0",
+  "description": "Base Airdrop Eligibility Checker - For Fun",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'"
+  }
+}
